@@ -1,0 +1,285 @@
+{
+  "business_name": "Fairlane Coffee House",
+  "currency": "USD",
+  "categories": [
+    {
+      "name": "Coffee",
+      "items": [
+        {
+          "id": "espresso",
+          "name": "Espresso",
+          "description": "Two shots of our signature espresso blend.",
+          "taste": "Strong, bold, refreshing",
+          "variants": [
+            {
+              "size": "Double shots, or 3 oz",
+              "calories": 2.7,
+              "price": 3
+            }
+          ]
+        },
+        {
+          "id": "espresso_macchiato",
+          "name": "Espresso Macchiato",
+          "description": "Two shots of our signature espresso blend topped with a spoonful of foamed milk.",
+          "taste": "Strong and milky",
+          "variants": [
+            {
+              "size": "4 oz",
+              "calories": 15,
+              "price": 3.5
+            }
+          ]
+        },
+        {
+          "id": "cortado",
+          "name": "Cortado",
+          "description": "Equal parts espresso (two shots) and steamed milk.",
+          "taste": "Strong and milky",
+          "variants": [
+            {
+              "size": "4 oz",
+              "calories": 15,
+              "price": 3.75
+            }
+          ]
+        },
+        {
+          "id": "cappuccino",
+          "name": "Cappuccino",
+          "description": "Equal parts espresso (two shots), steamed milk, and milk foam.",
+          "taste": "Moderately strong. Balanced and rich flavor with a velvety texture.",
+          "variants": [
+            {
+              "size": "6 oz",
+              "calories": 150,
+              "price": 4.25
+            }
+          ]
+        },
+        {
+          "id": "latte",
+          "name": "Latte",
+          "description": "Two shots of espresso, steamed milk, and a thin layer of milk foam on top.",
+          "taste": "Mild. Milky and creamy, sweet.",
+          "variants": [
+            {
+              "size": "12 oz",
+              "calories": 300,
+              "price": 4.75
+            }
+          ]
+        },
+        {
+          "id": "americano",
+          "name": "Americano",
+          "description": "Two shots of espresso pulled over 6 oz of hot water.",
+          "taste": "Moderately strong",
+          "variants": [
+            {
+              "size": "8 oz",
+              "calories": 10,
+              "price": 3.25
+            }
+          ]
+        },
+        {
+          "id": "affogato",
+          "name": "Affogato",
+          "description": "Scoops of Guernsey vanilla ice cream with two shots of our signature espresso pulled on top.",
+          "taste": "Creamy, sweet, and rich.",
+          "variants": [
+            {
+              "size": null,
+              "calories": 240,
+              "price": 5.25
+            }
+          ]
+        },
+        {
+          "id": "iced_coffee",
+          "name": "Iced Coffee",
+          "description": "Our Compass Blend coffee brewed over ice and served over fresh ice.",
+          "taste": "Strong, bright, and refreshing",
+          "variants": [
+            {
+              "size": "Small (8 oz)",
+              "calories": 10,
+              "price": 3.75
+            },
+            {
+              "size": "Medium (12 oz)",
+              "calories": 15,
+              "price": 4.25
+            },
+            {
+              "size": "Large (16 oz)",
+              "calories": 20,
+              "price": 4.75
+            }
+          ]
+        },
+        {
+          "id": "regular_coffee",
+          "name": "Regular Coffee",
+          "description": "Freshly brewed from beans that have been carefully selected, roasted and ground.",
+          "taste": "Strong and refreshing",
+          "variants": [
+            {
+              "size": "Small (8 oz)",
+              "calories": 10,
+              "price": 3.25
+            },
+            {
+              "size": "Medium (12 oz)",
+              "calories": 15,
+              "price": 3.75
+            },
+            {
+              "size": "Large (16 oz)",
+              "calories": 20,
+              "price": 4.25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Soft Drink",
+      "items": [
+        {
+          "id": "boba_tea",
+          "name": "Boba Tea",
+          "description": "Blended tea with milk, fruit and fruit juices, and tasty tapioca pearls.",
+          "taste": "",
+          "variants": [
+            {
+              "size": "Small (8 oz)",
+              "calories": 250,
+              "price": 3.5
+            },
+            {
+              "size": "Medium (12 oz)",
+              "calories": 375,
+              "price": 4
+            },
+            {
+              "size": "Large (16 oz)",
+              "calories": 500,
+              "price": 4.5
+            }
+          ],
+          "flavors": [
+            "Banana",
+            "Blue Berry",
+            "Peach",
+            "Mango",
+            "Passion Fruit",
+            "Strawberry"
+          ]
+        },
+        {
+          "id": "smoothie",
+          "name": "Smoothie",
+          "description": "Blended fruit drinks with a base of yogurt and milk.",
+          "taste": "",
+          "variants": [
+            {
+              "size": "Small (8 oz)",
+              "calories": 250,
+              "price": 3.5
+            },
+            {
+              "size": "Medium (12 oz)",
+              "calories": 375,
+              "price": 4
+            },
+            {
+              "size": "Large (16 oz)",
+              "calories": 500,
+              "price": 4.5
+            }
+          ],
+          "flavors": [
+            "Banana",
+            "Blue Berry",
+            "Peach",
+            "Mango",
+            "Passion Fruit",
+            "Strawberry"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "id": "donut",
+          "name": "Donut",
+          "description": "",
+          "taste": "",
+          "variants": [
+            {
+              "size": null,
+              "calories": 298,
+              "price": 2
+            }
+          ]
+        },
+        {
+          "id": "cupcake",
+          "name": "Cupcake",
+          "description": "",
+          "taste": "",
+          "variants": [
+            {
+              "size": null,
+              "calories": 210,
+              "price": 2.25
+            }
+          ]
+        },
+        {
+          "id": "brownie",
+          "name": "Brownie",
+          "description": "",
+          "taste": "",
+          "variants": [
+            {
+              "size": null,
+              "calories": 200,
+              "price": 2
+            }
+          ]
+        },
+        {
+          "id": "muffin",
+          "name": "Muffin",
+          "description": "",
+          "taste": "",
+          "variants": [
+            {
+              "size": null,
+              "calories": 467,
+              "price": 4.5
+            }
+          ]
+        },
+        {
+          "id": "cookie",
+          "name": "Cookie",
+          "description": "",
+          "taste": "",
+          "variants": [
+            {
+              "size": null,
+              "calories": 242,
+              "price": 2.5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
